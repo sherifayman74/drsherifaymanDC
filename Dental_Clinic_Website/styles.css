@@ -1,0 +1,489 @@
+/* استخدام CSS Variables لإدارة الألوان */
+:root {
+    --primary-color: #004085;
+    --secondary-color: #0069d9;
+    --hover-color: #218838;
+    --background-color: #f8f9fa;
+    --dark-background: #121212;
+    --dark-text: #ffffff;
+}
+
+/* تنسيق الصفحة العامة */
+body {
+    direction: rtl;
+    text-align: right;
+    font-family: 'Tajawal', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: #333;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* تحسين الوضع الليلي */
+body.dark-mode {
+    background-color: var(--dark-background);
+    color: var(--dark-text);
+}
+
+body.dark-mode .navbar {
+    background-color: #1f1f1f;
+}
+
+body.dark-mode .header {
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('clinic-background.jpg') no-repeat center/cover;
+    color: white;
+}
+
+body.dark-mode .contact-info {
+    color: var(--dark-text);
+}
+
+body.dark-mode .specialty-card {
+    background-color: #1f1f1f;
+    color: var(--dark-text);
+    border: 1px solid #333;
+}
+
+body.dark-mode .contact-btn {
+    background-color: #ff6f61;
+}
+
+body.dark-mode .facebook-link {
+    background-color: #166fe5;
+}
+
+/* زر الوضع الليلي */
+#darkModeToggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#darkModeToggle:hover {
+    background-color: var(--hover-color);
+}
+
+#modeIcon {
+    transition: transform 0.3s ease;
+}
+
+body.dark-mode #modeIcon {
+    transform: rotate(180deg);
+    /* تأثير دوران عند التبديل */
+}
+
+/* شريط التنقل */
+.navbar {
+    background-color: var(--primary-color);
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar ul li {
+    margin: 0 15px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: var(--hover-color);
+}
+
+/* القسم العلوي */
+.header {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('clinic-background.jpg') no-repeat center/cover;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.header img {
+    width: 700px;
+    filter: brightness(0) invert(1);
+}
+
+.header .facebook-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #1877f2;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header .facebook-link:hover {
+    background-color: #166fe5;
+    transform: scale(1.1);
+}
+
+.contact-info {
+    font-weight: bold;
+    font-size: 18px;
+    color: white;
+    margin-top: 10px;
+}
+
+/* أزرار اتصل بنا وواتساب */
+.contact-buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gradient-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #0069d9, #218838);
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.gradient-btn:hover {
+    background: linear-gradient(90deg, #218838, #0069d9);
+    transform: scale(1.1);
+}
+
+.whatsapp-btn {
+    background: linear-gradient(90deg, #25D366, #128C7E);
+}
+
+.whatsapp-btn:hover {
+    background: linear-gradient(90deg, #128C7E, #25D366);
+}
+
+/* التخصصات */
+.specialties {
+    background-color: var(--background-color);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.specialties h2 {
+    color: var(--primary-color);
+    text-align: center;
+}
+
+/* استخدام CSS Grid لتقسيم الكروت إلى 3 أعمدة */
+.specialties-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 أعمدة */
+    gap: 20px;
+    /* المسافة بين الكروت */
+}
+
+.specialty-card {
+    background-color: #fdfdfd;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.specialty-card:hover {
+    transform: scale(1.05);
+}
+
+.specialty-card i {
+    font-size: 40px;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.specialty-card h3 {
+    font-size: 20px;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.specialty-card p {
+    font-size: 16px;
+    color: #666;
+}
+
+/* مؤثرات تحريك ديناميكية */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+[data-animation="fade-in"] {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+[data-animation="slide-in-left"] {
+    animation: slideInLeft 1s ease-in-out;
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+[data-animation="zoom-in"] {
+    animation: zoomIn 1s ease-in-out;
+}
+
+/* حجز موعد بالعيادة */
+.booking-section {
+    background-color: var(--background-color);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.booking-section h2 {
+    color: var(--primary-color);
+    text-align: center;
+}
+
+#bookingForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: auto;
+}
+
+#bookingForm label {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+#bookingForm input,
+#bookingForm select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#bookingForm button {
+    padding: 10px;
+    font-size: 16px;
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#bookingForm button:hover {
+    background-color: var(--hover-color);
+}
+
+/* حجز استشارة عبر مكالمة فيديو */
+.video-consultation-section {
+    background-color: var(--background-color);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.video-consultation-section h2 {
+    color: var(--primary-color);
+    text-align: center;
+}
+
+#videoConsultationForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: auto;
+}
+
+#videoConsultationForm label {
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+#videoConsultationForm input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#videoConsultationForm button {
+    padding: 10px;
+    font-size: 16px;
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#videoConsultationForm button:hover {
+    background-color: var(--hover-color);
+}
+
+#confirmationDialog {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#confirmationDialog button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#agreeBtn {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+#disagreeBtn {
+    background-color: #ff4d4d;
+    color: white;
+}
+
+#agreeBtn:hover {
+    background-color: var(--hover-color);
+}
+
+#disagreeBtn:hover {
+    background-color: #ff1a1a;
+}
+
+/* مكان العيادة */
+.map {
+    background-color: var(--background-color);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.map h2 {
+    color: var(--primary-color);
+    text-align: center;
+}
+
+.map .contact-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.map .contact-btn:hover {
+    background-color: var(--hover-color);
+}
+
+/* استعلامات وسائل الإعلام */
+@media (max-width: 768px) {
+    .header img {
+        width: 300px;
+    }
+
+    .contact-info {
+        font-size: 16px;
+    }
+
+    .specialties-grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 أعمدة على شاشات متوسطة */
+    }
+}
+
+@media (max-width: 480px) {
+    .header img {
+        width: 200px;
+    }
+
+    .contact-info {
+        font-size: 14px;
+    }
+
+    .specialties-grid {
+        grid-template-columns: 1fr;
+        /* عمود واحد على شاشات صغيرة */
+    }
+}

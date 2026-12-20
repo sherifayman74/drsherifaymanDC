@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيادة دكتور شريف أيمن</title>
+    <!-- ربط خط Tajawal -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <!-- ربط ملف CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- ربط مكتبة Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <!-- زر الوضع الليلي -->
+    <div class="dark-mode-toggle">
+        <button id="darkModeToggle">
+            <i id="modeIcon" class="fa-solid fa-sun"></i> الوضع الليلي
+        </button>
+    </div>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#specialties">التخصصات</a></li>
+            <li><a href="#booking">حجز موعد</a></li>
+            <li><a href="#video-consultation">استشارة عبر الفيديو</a></li>
+            <li><a href="#map">مكان العيادة</a></li>
+        </ul>
+    </nav>
+
+    <!-- القسم العلوي -->
+    <div class="header" id="home">
+        <img src="hh1.png" alt="لوجو العيادة" loading="lazy">
+        <h1>عيادة دكتور شريف أيمن لتقويم وتجميل الأسنان</h1>
+        <p class="contact-info">
+            <i class="fa-solid fa-phone"></i> ٠١٥٥١٠٢٦٣٦٣ |
+            <i class="fa-solid fa-map-marker-alt"></i> فاقوس - أمام كوبري المطار - أعلى شركة تمويلي |
+            <i class="fa-solid fa-clock"></i> السبت - الخميس ٤م - ١٠م
+        </p>
+        <p><a href="https://www.facebook.com/sdclinicofficial" target="_blank" class="facebook-link"><i
+                    class="fab fa-facebook"></i> صفحتنا على فيسبوك</a></p>
+
+        <!-- أزرار اتصل بنا وواتساب -->
+        <div class="contact-buttons">
+            <a href="tel:01551026363" class="gradient-btn">
+                <i class="fa-solid fa-phone"></i> اتصل بنا
+            </a>
+            <a href="https://wa.me/01551026363" class="gradient-btn whatsapp-btn">
+                <i class="fab fa-whatsapp"></i> واتساب
+            </a>
+        </div>
+    </div>
+
+    <!-- التخصصات -->
+    <div class="specialties" id="specialties">
+        <h2>التخصصات في العيادة</h2>
+        <div class="specialties-grid">
+            <div class="specialty-card" data-animation="fade-in">
+                <i class="fa-solid fa-tooth"></i>
+                <h3>تقويم الأسنان</h3>
+                <p>تصحيح ترتيب الأسنان باستخدام أحدث التقنيات مثل التقويم الشفاف والمعدني.<br>علاج مشاكل الفك والمفاصل
+                    وبروز الأسنان وازدحامها.</p>
+            </div>
+            <div class="specialty-card" data-animation="slide-in-left">
+                <i class="fa-solid fa-fill-drip"></i>
+                <h3>تجميل الأسنان</h3>
+                <p>تحسين مظهر الأسنان باستخدام الحشوات الضوئية والتبييض.<br>تركيب الفينير (Veneers) واللومينير
+                    (Lumineers).</p>
+            </div>
+            <div class="specialty-card" data-animation="zoom-in">
+                <i class="fa-solid fa-seedling"></i>
+                <h3>زراعة الأسنان</h3>
+                <p>استبدال الأسنان المفقودة بجذور صناعية متينة.<br>حلول دائمة وطبيعية للأسنان المفقودة.</p>
+            </div>
+            <div class="specialty-card" data-animation="fade-in">
+                <i class="fa-solid fa-child"></i>
+                <h3>طب أسنان الأطفال</h3>
+                <p>رعاية خاصة للأطفال لتعزيز صحة الأسنان منذ الصغر.<br>علاج المشاكل المبكرة مثل تسوس الأسنان اللبنية.
+                </p>
+            </div>
+            <div class="specialty-card" data-animation="slide-in-left">
+                <i class="fa-solid fa-toothbrush"></i>
+                <h3>علاج اللثة</h3>
+                <p>الوقاية من أمراض اللثة وعلاجها.<br>تنظيف عميق وإزالة الجير والبلاك بأكثر الأجهزة أماناً.</p>
+            </div>
+            <div class="specialty-card" data-animation="zoom-in">
+                <i class="fa-solid fa-star"></i>
+                <h3>تبييض الأسنان</h3>
+                <p>تقنيات متطورة للحصول على أسنان أكثر بياضًا.<br>استخدام مواد آمنة وفعالة.</p>
+            </div>
+            <div class="specialty-card" data-animation="fade-in">
+                <i class="fa-solid fa-crown"></i>
+                <h3>تركيبات الأسنان</h3>
+                <p>تركيب الجسور والتركيبات الثابتة والمتحركة.<br>تعويض الأسنان المفقودة بجودة عالية بجميع خامات
+                    التركيبات الموجودة في طب الأسنان.</p>
+            </div>
+            <div class="specialty-card" data-animation="slide-in-left">
+                <i class="fa-solid fa-scalpel"></i>
+                <h3>جراحة الفم والأسنان</h3>
+                <p>إجراء عمليات جراحية مثل خلع ضرس العقل وزراعة الأسنان.<br>علاج حالات الالتهابات والخراج الشديدة.</p>
+            </div>
+            <div class="specialty-card" data-animation="zoom-in">
+                <i class="fa-solid fa-flask"></i>
+                <h3>حشوات الأسنان</h3>
+                <p>علاج التسوس باستخدام مواد حديثة مثل الحشوات الضوئية.<br>تحسين شكل ووظيفة الأسنان التالفة.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- حجز موعد بالعيادة -->
+    <div class="booking-section" id="booking">
+        <h2>حجز موعد بالعيادة</h2>
+        <form id="bookingForm">
+            <label for="name">اسمك:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="phone">رقم الهاتف:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="date">تاريخ الحجز:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="service">نوع الخدمة:</label>
+            <select id="service" name="service" required>
+                <option value="" disabled selected>اختر نوع الخدمة</option>
+                <option value="تقويم الأسنان">تقويم الأسنان</option>
+                <option value="تجميل الأسنان">تجميل الأسنان</option>
+                <option value="زراعة الأسنان">زراعة الأسنان</option>
+                <option value="طب أسنان الأطفال">طب أسنان الأطفال</option>
+                <option value="علاج اللثة">علاج اللثة</option>
+                <option value="تبييض الأسنان">تبييض الأسنان</option>
+                <option value="تركيبات الأسنان">تركيبات الأسنان</option>
+                <option value="جراحة الفم والأسنان">جراحة الفم والأسنان</option>
+                <option value="حشوات الأسنان">حشوات الأسنان</option>
+            </select>
+
+            <button type="submit">إرسال</button>
+        </form>
+    </div>
+
+    <!-- حجز استشارة عبر مكالمة فيديو -->
+    <div class="video-consultation-section" id="video-consultation">
+        <h2>حجز استشارة عبر مكالمة فيديو</h2>
+        <form id="videoConsultationForm">
+            <label for="vName">اسمك:</label>
+            <input type="text" id="vName" name="vName" required>
+
+            <label for="vPhone">رقم الهاتف:</label>
+            <input type="tel" id="vPhone" name="vPhone" required>
+
+            <button type="submit">إرسال</button>
+        </form>
+        <div id="confirmationDialog" style="display: none;">
+            <p>تكلفة الاستشارة هي 100 جنيه مصري. هل توافق؟</p>
+            <button id="agreeBtn">موافق</button>
+            <button id="disagreeBtn">غير موافق</button>
+        </div>
+    </div>
+
+    <!-- مكان العيادة -->
+    <div class="map" id="map">
+        <h2>اضغط هنا للوصول لـ مكان العيادة على خرائط جوجل</h2>
+        <p style="text-align: center;">
+            <a href="https://maps.app.goo.gl/dRPMkY6fQeomY3Y29" target="_blank" class="contact-btn">
+                <i class="fa-solid fa-map-location-dot"></i> فتح الخريطة
+            </a>
+        </p>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
